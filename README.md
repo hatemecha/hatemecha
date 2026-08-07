@@ -2,9 +2,9 @@
 
 # hatemecha
 
-Hago webs, vibecodeo descaradamente y convierto problemas muy específicos en herramientas que probablemente solo yo quería al principio.
+Hago webs, vibecodeo descaradamente y creo herramientas que me ayuden a mi y quizas a alguien más.
 
-[**porqueodiasamecha.lol**](https://porqueodiasamecha.lol)
+[**portfolio web**](https://hatemecha.github.io/hatemecha-web/)
 
 <br />
 
@@ -20,11 +20,10 @@ Hago webs, vibecodeo descaradamente y convierto problemas muy específicos en he
 
 ---
 
-## cosas que hice
+## mis proyectos favoritos
 
-- [**hatewebcam**](https://github.com/hatemecha/hatewebcam-web) — cámara y editor de video local en el navegador. [demo](https://hatemecha.github.io/hatewebcam-web/)
-- [**iHatePDF**](https://github.com/hatemecha/iHatePDF) — herramientas para trabajar con PDF sin subirlos a ningún servidor. [demo](https://hatemecha.github.io/iHatePDF/)
-- [**porqueodiasamecha**](https://github.com/hatemecha/porqueodiasamecha) — mi web, laboratorio y basurero digital.
-- [**(g)old-editor**](https://github.com/hatemecha/g-old-editor) — editor retro de video hecho con Python y OpenCV.
+- [**hatewebcam**](https://github.com/hatemecha/hatewebcam-web) — cámara y editor de video local en el navegador. [web](https://hatemecha.github.io/hatewebcam-web/)
+- [**porqueodiasamecha**](https://github.com/hatemecha/hatemecha-web) — mi portfolio, como dev y artista.
+- [**server-tui**](https://github.com/hatemecha/server-tui) — humilde intento de monitor de servidores. 
 
-También hice webs para [Paprika](https://github.com/hatemecha/paprika-web) y [Ruido Molesto](https://github.com/hatemecha/ruido-molesto-web), además de algunos temas para programas que uso.
+También hice webs para la banda [Paprika Spicy](paprika.lol) y para el sello [Ruido Molesto](https://ruidomolesto.online/).

@@ -23,7 +23,7 @@ Hago webs, vibecodeo descaradamente y creo herramientas que me ayuden a mi y qui
 ## mis proyectos favoritos
 
 - [**hatewebcam**](https://github.com/hatemecha/hatewebcam-web) — cámara y editor de video local en el navegador. [web](https://hatemecha.github.io/hatewebcam-web/)
-- [**porqueodiasamecha**](https://github.com/hatemecha/hatemecha-web) — mi portfolio, como dev y artista.
+- [**hatemecha web**](https://github.com/hatemecha/hatemecha-web) — mi portfolio, como dev y artista.
 - [**server-tui**](https://github.com/hatemecha/server-tui) — humilde intento de monitor de servidores. 
 
-También hice webs para la banda [Paprika Spicy](paprika.lol) y para el sello [Ruido Molesto](https://ruidomolesto.online/).
+También hice webs para la banda [Paprika Spicy](https://paprika.lol/) y para el sello [Ruido Molesto](https://ruidomolesto.online/).
